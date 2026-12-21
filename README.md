@@ -16,11 +16,11 @@
 
 ## ?ne ??kan ?zellikler
 
-- **S?f?r Kurulum Y?k?:** Python veya ek k?t?phane gerektirmez; tek kurulum sihirbaz? ile yerel kullan?c? dizinine (`%LOCALAPPDATA%\SW-MFG-CORE`) y?netici izni istemeden kurulur.
-- **Otomatik Hammadde BOM & Canl? Maliyet Excel'i:** Aktif SOLIDWORKS par?a/montaj?n? tarar; imalat kategorilerini (CNC Freze, Torna, Sac Metal, Profil, Sat?n Alma) ay?r?p canl? form?ll? teklif ve hammadde tablolar? ?retir.
+- **S?f?r Kurulum Y?k?:** Python veya ek k?t?phane gerektirmez; tek kurulum sihirbaz? ile `%LOCALAPPDATA%\SW-MFG-CORE` dizinine y?netici izni istemeden kurulur.
+- **Otomatik Hammadde BOM & Canl? Maliyet Excel'i:** Aktif SOLIDWORKS par?a/montaj?n? tarar; CNC Freze, Torna, Sac Metal, Profil ve Sat?n Alma kalemlerini ay?r?p canl? form?ll? teklif tablolar? ?retir.
 - **Deterministik DFM & Tasarruf Motoru:** Buy-to-Fly tala? oran?, stok/plaka optimizasyonu ve Pareto maliyet yo?unla?malar?n? tespit edip **0?100 DFM Skoru** ve tahmini TL tasarrufu hesaplar.
-- **A3/A4 ISO 7200 Teknik Resim & Montaj Kapak Sayfas?:** T?m imalat par?alar?na otomatik ?l?ekli teknik resim olu?turur, vekt?rel ISO 5457/7200 antet giydirir ve 1. sayfaya g?lgeli izometrik montaj + ?apraz referansl? BOM kapa?? ekleyerek yer imli tek at?lye PDF'i birle?tirir.
-- **Sac Metal DXF & 1D Profil Nesting:** Lazer kesim a??n?mlar? ve standart boy kesim planlar?n? tek pakette (.zip) toplar.
+- **A3/A4 ISO 7200 Teknik Resim & Montaj Kapak Sayfas?:** ?malat par?alar?na otomatik ?l?ekli teknik resim olu?turur, vekt?rel ISO 5457/7200 antet giydirir ve 1. sayfaya g?lgeli izometrik montaj + ?apraz referansl? BOM kapa?? ekleyerek yer imli tek at?lye PDF'i birle?tirir.
+- **Sac Metal DXF & 1D Profil Nesting:** Lazer kesim a??n?mlar? ve standart boy kesim planlar?n? tek `.zip` paketinde toplar.
 
 ## Sistem Gereksinimleri
 
@@ -36,4 +36,4 @@
 
 ## Lisans ve Kullan?m Ko?ullar?
 
-Bu yaz?l?m kapal? kaynak olarak da??t?lmaktad?r. T?m haklar? sakl?d?r; tersine m?hendislik, kaynak kod ??karma veya izinsiz ticari yeniden da??t?m yasakt?r. Geri bildirim ve hata bildirimleri i?in **Issues** sekmesini kullanabilirsiniz.
+Bu yaz?l?m kapal? kaynak olarak da??t?lmaktad?r. T?m haklar? sakl?d?r; tersine m?hendislik, kaynak kod ??karma veya izinsiz ticari yeniden da??t?m yasakt?r.
