@@ -14,6 +14,14 @@
 
 ---
 
+## Arayüz ve Çıktı Önizleme
+
+### Otomatik A3 ISO 7200 Montaj Kapağı & BOM Tablosu
+
+<p align="center"><img src="docs/preview_a3_cover.png" alt="A3 ISO 7200 Montaj Kapağı" width="92%" /></p>
+
+---
+
 ## Öne Çıkan Özellikler
 
 - **Sıfır Kurulum Yükü:** Python veya ek kütüphane gerektirmez; tek kurulum sihirbazı ile `%LOCALAPPDATA%\SW-MFG-CORE` dizinine yönetici izni istemeden kurulur.
