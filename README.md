@@ -1,47 +1,73 @@
 <div align="center">
-  <img src="docs/logo.png" alt="SW-MFG-CORE Logo" width="110" />
-  <h1>SW-MFG-CORE</h1>
-  <p><strong>SOLIDWORKS için Deterministik BOM, Canlı Maliyet, DFM Tasarruf Analizi ve A3 ISO Teknik Resim Otomasyon Paketi</strong></p>
 
-  <p>
-    <a href="https://github.com/ugurtemur/sw-mfg-core-releases/releases/latest">
-      <img src="https://img.shields.io/badge/Windows%20Kurulum-v2.0.0%20%C4%B0ndir-2563EB?style=for-the-badge&logo=windows" alt="İndir" />
-    </a>
-    <img src="https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-0F172A?style=for-the-badge" alt="Platform" />
-    <img src="https://img.shields.io/badge/Python%20Gerektirmez-Ba%C4%9F%C4%B1ms%C4%B1z%20EXE-16A34A?style=for-the-badge" alt="Standalone" />
-  </p>
+<img src="assets/app_logo.png" alt="SW-AI-CORE Logo" width="128" />
+
+# SW-AI-CORE
+
+**SOLIDWORKS için Birleşik Yapay Zekâ Asistanı (MCP) & Otomatik İmalat, Maliyet, DFM ve ISO 7200 Teknik Resim Stüdyosu**
+
+[![Release](https://img.shields.io/badge/Sürüm-v3.0.0-1f6feb?style=for-the-badge)](https://github.com/ugurtemur/sw-mfg-core-releases/releases/latest)
+[![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011%20(64--bit)-0078D6?style=for-the-badge&logo=windows)](https://github.com/ugurtemur/sw-mfg-core-releases/releases/latest)
+[![SOLIDWORKS](https://img.shields.io/badge/SOLIDWORKS-COM%20API-D9232E?style=for-the-badge)](https://github.com/ugurtemur/sw-mfg-core-releases/releases/latest)
+[![MCP](https://img.shields.io/badge/Claude%20MCP-54%20Araç-CC785C?style=for-the-badge)](https://github.com/ugurtemur/sw-mfg-core-releases/releases/latest)
+
+<br />
+
+**[⬇️ SW-AI-CORE v3.0.0 İndir (Windows Kurulum — Python Gerektirmez)](https://github.com/ugurtemur/sw-mfg-core-releases/releases/latest)**
+
 </div>
 
 ---
 
-## Arayüz ve Çıktı Önizleme
+## Neden SW-AI-CORE?
 
-### Otomatik A3 ISO 7200 Montaj Kapağı & BOM Tablosu
+**SW-AI-CORE**, SOLIDWORKS üzerinde tasarım yapan mühendisler ve imalat atölyeleri için tek bir Windows kurulumunda iki motoru bir araya getirir:
 
-<p align="center"><img src="docs/preview_a3_cover.png" alt="A3 ISO 7200 Montaj Kapağı" width="92%" /></p>
+* **Atölye & İmalat Stüdyosu (`SW-AI-CORE.exe`):** Açık parça veya montajı tarayarak BOM Excel’i, hammadde + işçilik teklif tablosu, deterministik DFM tasarruf raporu, sac metal DXF açınımları, 1D profil kesim planı ve **3D gölgeli izometrikli A3/A4 ISO 7200 teknik resim paketini** tek tıkla üretir.
+* **Claude Desktop AI Motoru (`SW-AI-MCP.exe`):** Python, sanal ortam veya terminal kurulumu olmadan Claude Desktop’a otomatik bağlanan **54 araçlı** yerel MCP sunucusuyla modelinizi doğal dille inceleyin, maliyetlendirin ve yönetin.
 
 ---
 
-## Öne Çıkan Özellikler
+## Temel Yetenekler
 
-- **Sıfır Kurulum Yükü:** Python veya ek kütüphane gerektirmez; tek kurulum sihirbazı ile `%LOCALAPPDATA%\SW-MFG-CORE` dizinine yönetici izni istemeden kurulur.
-- **Otomatik Hammadde BOM & Canlı Maliyet Excel'i:** Aktif SOLIDWORKS parça/montajını tarar; CNC Freze, Torna, Sac Metal, Profil ve Satın Alma kalemlerini ayırıp canlı formüllü teklif tabloları üretir.
-- **Deterministik DFM & Tasarruf Motoru:** Buy-to-Fly talaş oranı, stok/plaka optimizasyonu ve Pareto maliyet yoğunlaşmalarını tespit edip **0–100 DFM Skoru** ve tahmini TL tasarrufu hesaplar.
-- **A3/A4 ISO 7200 Teknik Resim & Montaj Kapak Sayfası:** İmalat parçalarına otomatik ölçekli teknik resim oluşturur, vektörel ISO 5457/7200 antet giydirir ve 1. sayfaya gölgeli izometrik montaj + çapraz referanslı BOM kapağı ekleyerek yer imli tek atölye PDF'i birleştirir.
-- **Sac Metal DXF & 1D Profil Nesting:** Lazer kesim açınımları ve standart boy kesim planlarını tek `.zip` paketinde toplar.
+| Modül | Öne Çıkan Özellikler |
+| :--- | :--- |
+| **Otomatik ISO 7200 Teknik Resim** | 1. sayfada **3D Gölgeli + Kenarlı** Genel Montaj Kapağı & vektörel BOM tablosu; devamında tüm imalat parçaları için otomatik ölçekli A3/A4 teknik resimler, sayfa referansları (`S.2..S.N` / `S.A`) ve özelleştirilebilir kurumsal antet |
+| **Canlı Maliyet & Teklif Motoru** | CNC freze, torna, sac metal lazer/büküm, profil kesim ve satın alma kalemleri için düzenlenebilir TL/kg, saatlik tezgâh, montaj/çapak, kâr ve KDV hesaplaması (formüllü Excel çıktısı) |
+| **Deterministik DFM Analizi** | Yüksek talaş/fire oranı (Buy-to-Fly), blok frezeleme yerine hazır lama/lazer kesim fırsatları, Pareto maliyet yoğunlaşması ve tekil setup yükü için TL bazlı somut tasarruf önerileri |
+| **54 Araçlı Claude Desktop MCP** | **49 CAD & FEA aracı** (geometri okuma, eksik tanımlı sketch/çakışma kontrolü, izometrik görünüm, parametrik düzenleme) + **5 İmalat aracı** (`mfg_*`) ile sohbetten doğrudan atölye paketi üretimi |
+| **Sac Metal & Profil Üretimi** | Sac metal parçalar için otomatik 1:1 lazer DXF açınımı, profil parçalar için 1D boy kesim optimizasyonu (nesting) ve tüm çıktıları tek `.zip` paketinde toplama |
 
-## Sistem Gereksinimleri
+---
 
-- Windows 10 / 11 (64-bit)
-- Kurulu ve çalışan **SOLIDWORKS** (2020 ve üzeri sürümler)
+## Çıktı Örnekleri
 
-## Kurulum ve Kullanım
+<table><tr><td align="center"><img src="assets/preview_iso_cover.png" alt="ISO 7200 Montaj Kapağı ve BOM" /><br /><strong>3D Gölgeli Genel Montaj Kapağı &amp; Vektörel BOM</strong></td></tr></table>
 
-1. [**Son Sürüm (Releases)**](https://github.com/ugurtemur/sw-mfg-core-releases/releases/latest) sayfasından `SW-MFG-CORE_Setup_v2.0.0.exe` dosyasını indirin.
-2. Kurulum dosyasını çalıştırın. Bireysel geliştirici paketi olduğundan Windows SmartScreen uyarısı çıkarsa **Ek bilgi → Yine de çalıştır** seçeneğiyle devam edin.
-3. SOLIDWORKS'te bir parça veya montaj açıkken masaüstü kısayolundan **SW-MFG-CORE** uygulamasını başlatın.
-4. **Fiyat & Oran Ayarları** ve **Teknik Resim & Antet** sekmelerinden kendi firma bilgilerinizi, logonuzu ve atölye birim fiyatlarınızı kaydedin.
+---
 
-## Lisans ve Kullanım Koşulları
+## 30 Saniyede Kurulum
 
-Bu yazılım kapalı kaynak olarak dağıtılmaktadır. Tüm hakları saklıdır; tersine mühendislik, kaynak kod çıkarma veya izinsiz ticari yeniden dağıtım yasaktır.
+1. **[Releases](https://github.com/ugurtemur/sw-mfg-core-releases/releases/latest)** sayfasından **`SW-AI-CORE_Setup_v3.0.0.exe`** dosyasını indirin.
+2. Kurulum sihirbazını çalıştırın ve **"Claude Desktop'a otomatik bağla"** kutucuğunu işaretli bırakın *(hem klasik hem Microsoft Store / MSIX Claude Desktop kurulumlarını otomatik tanır)*.
+3. Claude Desktop açıksa sistem tepsisinden tamamen kapatıp (**Quit**) yeniden başlatın.
+4. SOLIDWORKS’te herhangi bir parça veya montaj açın — ister **SW-AI-CORE** arayüzünden tek tıkla üretim paketi alın, ister Claude Desktop’a *"Açık modelin maliyet ve DFM analizini çıkar"* yazın.
+
+> **Sistem Gereksinimleri:** Windows 10 / 11 (64-bit) · Kurulu SOLIDWORKS (COM API) · AI asistanı için isteğe bağlı Claude Desktop.
+
+---
+
+## Gizlilik & Güvenlik
+
+* **%100 Yerel Çalışma:** Tüm CAD taraması, maliyet hesabı, DXF ve PDF üretimi tamamen kendi bilgisayarınızda gerçekleşir; `.SLDPRT` / `.SLDASM` dosyalarınız hiçbir harici sunucuya yüklenmez.
+* **Güvenli Mod (`--safe-mode`):** Claude Desktop bağlantısı varsayılan olarak güvenli modda açılır; kontrolsüz sistem komutlarını engeller.
+
+---
+
+## Geri Bildirim & Destek
+
+Hata bildirimleri, yeni özellik talepleri veya kurumsal özelleştirme (özel antet, ERP/fiyat entegrasyonu) için **[Issues](https://github.com/ugurtemur/sw-mfg-core-releases/issues)** sekmesinden kayıt açabilirsiniz.
+
+<div align="center">
+  <sub>Developed by <strong>Uğur Temur</strong> · SW-AI-CORE Suite</sub>
+</div>
