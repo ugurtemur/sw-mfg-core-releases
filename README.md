@@ -113,6 +113,8 @@
 
 Hata bildirimleri, yeni özellik talepleri veya kurumsal özelleştirme (özel antet, ERP/fiyat entegrasyonu) için **[Issues](https://github.com/ugurtemur/sw-mfg-core-releases/issues)** sekmesinden kayıt açabilirsiniz.
 
+Doğrudan iletişim veya kurumsal talepler için **[ugurtemur.528@gmail.com](mailto:ugurtemur.528@gmail.com)** adresinden ulaşabilirsiniz.
+
 <div align="center">
   <sub>Developed by <strong>Uğur Temur</strong> · SW-AI-CORE Suite</sub>
 </div>
