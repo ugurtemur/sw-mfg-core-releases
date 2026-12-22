@@ -27,10 +27,11 @@
 * **Claude Desktop AI Motoru (`SW-AI-MCP.exe`):** Python, sanal ortam veya terminal kurulumu olmadan Claude Desktop’a otomatik bağlanan **54 araçlı** yerel MCP sunucusuyla modelinizi doğal dille inceleyin, maliyetlendirin ve yönetin.
 
 <div align="center">
-  <img src="assets/preview_gui.png" alt="SW-AI-CORE Masaüstü Üretim Paneli" width="92%" />
+  <img src="assets/preview_gui.png" alt="SW-AI-CORE Masaüstü Üretim Paneli" width="95%" />
   <br />
-  <sub><em>SW-AI-CORE Üretim Paneli — Tek tıkla canlı maliyet, DFM skoru, tasarruf bulguları ve tam atölye paketi</em></sub>
+  <sub><em>SW-AI-CORE Üretim Paneli — Tek tıkla canlı maliyet, DFM imalat skoru, tasarruf tespitleri ve tam atölye paketi</em></sub>
 </div>
+
 ---
 
 ## Temel Yetenekler
@@ -45,23 +46,46 @@
 
 ---
 
-## Arayüz ve AI Entegrasyonu
+## Otomatik ISO 7200 & 3D Gölgeli Teknik Resim Çıktıları
 
 <table>
   <tr>
-    <td align="center" width="50%"><img src="assets/preview_ai_tab.png" alt="Claude Desktop MCP Bağlantı Paneli" /><br /><strong>Tek Tık Claude Desktop MCP Bağlantısı (54 Araç)</strong></td>
-    <td align="center" width="50%"><img src="assets/preview_antet.png" alt="ISO 7200 Teknik Resim ve Antet Ayarları" /><br /><strong>Özelleştirilebilir ISO 7200 Antet, Logo &amp; Tolerans Ayarları</strong></td>
+    <td align="center" width="50%">
+      <img src="assets/preview_iso_cover.png" alt="3D Gölgeli Genel Montaj Kapağı ve BOM" />
+      <br />
+      <strong>1. Sayfa: 3D Gölgeli Genel Montaj Kapağı &amp; Vektörel BOM</strong>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/preview_iso_part.png" alt="3D Gölgeli İzometrikli Parça Teknik Resmi" />
+      <br />
+      <strong>İmalat Parçası: Çoklu Görünüş, Ölçülendirme &amp; 3D İzometrik</strong>
+    </td>
   </tr>
 </table>
 
 ---
 
-## Otomatik ISO 7200 & 3D Gölgeli Teknik Resim Çıktıları
+## Arayüz, Maliyet & Claude AI Entegrasyonu
 
 <table>
   <tr>
-    <td align="center" width="50%"><img src="assets/preview_iso_cover.png" alt="3D Gölgeli Genel Montaj Kapağı ve BOM" /><br /><strong>1. Sayfa: 3D Gölgeli Genel Montaj Kapağı &amp; Vektörel BOM</strong></td>
-    <td align="center" width="50%"><img src="assets/preview_iso_part.png" alt="3D Gölgeli İzometrikli Parça Teknik Resmi" /><br /><strong>İmalat Parçası: Çoklu Görünüş, Ölçülendirme &amp; 3D İzometrik</strong></td>
+    <td align="center" width="50%">
+      <img src="assets/preview_ai_tab.png" alt="Claude Desktop MCP Bağlantı Paneli" />
+      <br />
+      <strong>Tek Tık Claude Desktop MCP Bağlantısı (54 Araç · Güvenli Mod)</strong>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/preview_pricing.png" alt="Fiyat ve Tezgâh Oran Ayarları" />
+      <br />
+      <strong>Özelleştirilebilir Hammadde, Tezgâh &amp; Teklif Tarifeleri</strong>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">
+      <img src="assets/preview_antet.jpg" alt="ISO 7200 Teknik Resim ve Antet Ayarları" width="75%" />
+      <br />
+      <strong>ISO 7200 Kurumsal Antet, Şeffaf Logo &amp; Tolerans Ayarları</strong>
+    </td>
   </tr>
 </table>
 
