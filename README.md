@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/app_logo.png" alt="SW-AI-CORE Logo" width="128" />
+<img src="assets/app_logo.png" alt="SW-AI-CORE Logo" width="124" />
 
 # SW-AI-CORE
 
@@ -26,13 +26,18 @@
 * **Atölye & İmalat Stüdyosu (`SW-AI-CORE.exe`):** Açık parça veya montajı tarayarak BOM Excel’i, hammadde + işçilik teklif tablosu, deterministik DFM tasarruf raporu, sac metal DXF açınımları, 1D profil kesim planı ve **3D gölgeli izometrikli A3/A4 ISO 7200 teknik resim paketini** tek tıkla üretir.
 * **Claude Desktop AI Motoru (`SW-AI-MCP.exe`):** Python, sanal ortam veya terminal kurulumu olmadan Claude Desktop’a otomatik bağlanan **54 araçlı** yerel MCP sunucusuyla modelinizi doğal dille inceleyin, maliyetlendirin ve yönetin.
 
+<div align="center">
+  <img src="assets/preview_gui.png" alt="SW-AI-CORE Masaüstü Üretim Paneli" width="92%" />
+  <br />
+  <sub><em>SW-AI-CORE Üretim Paneli — Tek tıkla canlı maliyet, DFM skoru, tasarruf bulguları ve tam atölye paketi</em></sub>
+</div>
 ---
 
 ## Temel Yetenekler
 
 | Modül | Öne Çıkan Özellikler |
 | :--- | :--- |
-| **Otomatik ISO 7200 Teknik Resim** | 1. sayfada **3D Gölgeli + Kenarlı** Genel Montaj Kapağı & vektörel BOM tablosu; devamında tüm imalat parçaları için otomatik ölçekli A3/A4 teknik resimler, sayfa referansları (`S.2..S.N` / `S.A`) ve özelleştirilebilir kurumsal antet |
+| **Otomatik ISO 7200 Teknik Resim** | 1. sayfada **3D Gölgeli + Kenarlı** Genel Montaj Kapağı & vektörel BOM tablosu; devamında tüm imalat parçaları için otomatik ölçekli A3/A4 teknik resimler, sağ üstte 3D gölgeli izometrik görünüş, sayfa referansları (`S.2..S.N` / `S.A`) ve özelleştirilebilir kurumsal antet |
 | **Canlı Maliyet & Teklif Motoru** | CNC freze, torna, sac metal lazer/büküm, profil kesim ve satın alma kalemleri için düzenlenebilir TL/kg, saatlik tezgâh, montaj/çapak, kâr ve KDV hesaplaması (formüllü Excel çıktısı) |
 | **Deterministik DFM Analizi** | Yüksek talaş/fire oranı (Buy-to-Fly), blok frezeleme yerine hazır lama/lazer kesim fırsatları, Pareto maliyet yoğunlaşması ve tekil setup yükü için TL bazlı somut tasarruf önerileri |
 | **54 Araçlı Claude Desktop MCP** | **49 CAD & FEA aracı** (geometri okuma, eksik tanımlı sketch/çakışma kontrolü, izometrik görünüm, parametrik düzenleme) + **5 İmalat aracı** (`mfg_*`) ile sohbetten doğrudan atölye paketi üretimi |
@@ -40,9 +45,25 @@
 
 ---
 
-## Çıktı Örnekleri
+## Arayüz ve AI Entegrasyonu
 
-<table><tr><td align="center"><img src="assets/preview_iso_cover.png" alt="ISO 7200 Montaj Kapağı ve BOM" /><br /><strong>3D Gölgeli Genel Montaj Kapağı &amp; Vektörel BOM</strong></td></tr></table>
+<table>
+  <tr>
+    <td align="center" width="50%"><img src="assets/preview_ai_tab.png" alt="Claude Desktop MCP Bağlantı Paneli" /><br /><strong>Tek Tık Claude Desktop MCP Bağlantısı (54 Araç)</strong></td>
+    <td align="center" width="50%"><img src="assets/preview_antet.png" alt="ISO 7200 Teknik Resim ve Antet Ayarları" /><br /><strong>Özelleştirilebilir ISO 7200 Antet, Logo &amp; Tolerans Ayarları</strong></td>
+  </tr>
+</table>
+
+---
+
+## Otomatik ISO 7200 & 3D Gölgeli Teknik Resim Çıktıları
+
+<table>
+  <tr>
+    <td align="center" width="50%"><img src="assets/preview_iso_cover.png" alt="3D Gölgeli Genel Montaj Kapağı ve BOM" /><br /><strong>1. Sayfa: 3D Gölgeli Genel Montaj Kapağı &amp; Vektörel BOM</strong></td>
+    <td align="center" width="50%"><img src="assets/preview_iso_part.png" alt="3D Gölgeli İzometrikli Parça Teknik Resmi" /><br /><strong>İmalat Parçası: Çoklu Görünüş, Ölçülendirme &amp; 3D İzometrik</strong></td>
+  </tr>
+</table>
 
 ---
 
