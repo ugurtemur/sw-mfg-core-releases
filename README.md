@@ -63,6 +63,34 @@
   </tr>
 </table>
 
+<!-- BENCHMARK_START -->
+---
+
+## Gerçek Montaj Kıyaslaması (8.7 sn vs 3–5 Saat) & Örnek Çıktılar
+
+Kurulum yapmadan önce çıktıları bizzat incelemek isteyen mühendisler ve imalat atölyeleri için **16 benzersiz kalem / 40 parça** içeren gerçek bir elektromekanik gimbal montajının (eta_v2 — 7 özel imalat, 9 satın alma, **3.23 kg net / 11.57 kg ham ağırlık**) doğrudan **SW-AI-CORE v3.0.0** ile üretilmiş verileri:
+
+| İşlem / Metrik | SW-AI-CORE v3.0.0 | Manuel Mühendislik Süreci |
+| :--- | :--- | :--- |
+| **BOM + Canlı Maliyet Excel + DFM Raporu** | **8.7 saniye** | ~1.5 – 2.5 saat |
+| **8 Sayfa A3 ISO 7200 3D Gölgeli Teknik Resim Paketi** | **~1 – 2 dakika** | ~2 – 3 saat |
+| **Toplam Ön Hazırlık Süresi** | **~2 dakika** | **3 – 5 saat** |
+| **Tespit Edilen Somut Tasarruf Fırsatı** | **%17.9 – %27.5** *(2,341 – 3,599 TL / 7 bulgu)* | Genellikle üretime geçildikten sonra fark edilir |
+
+**Örnek DFM Bulgularından Öne Çıkanlar:**
+* **Yüksek Talaş / Fire (Cradle):** 1.555 kg ham kütükten 0.206 kg net parça (**7.5x Buy-to-Fly**, %86.7 talaş) → ~426–666 TL tasarruf fırsatı.
+* **Hazır Lama / Çubuk Fırsatı (Lama × 6):** Blok CNC freze yerine standart çekme lama kesimi → ~441–636 TL tasarruf fırsatı.
+* **Plaka İmalat Yöntemi (Şasi_Izolator):** 10 mm düz plakada blok freze yerine lazer / su jeti kesim → ~365–545 TL tasarruf fırsatı.
+
+> *Not: Deterministik DFM tespitleri mühendisin onayını ikame etmez; tekrarlayan tablo, stok hesabı ve taslak teknik resim yükünü saniyelere indirerek mühendisin asıl GD&T tolerans ve yapısal doğrulama döngüsüne odaklanmasını sağlar.*
+
+### İndirilebilir Örnek Çıktı Paketi (sample_outputs/)
+
+* 📦 **[SW-AI-CORE_Sample_Output_beta_v2.zip](https://github.com/ugurtemur/sw-mfg-core-releases/raw/main/sample_outputs/SW-AI-CORE_Sample_Output_beta_v2.zip)** — Tüm örnek çıktılar tek pakette (Excel + 8 Sayfa A3 PDF)
+* 📊 **[01_BOM_Hammadde_beta_v2.xlsx](https://github.com/ugurtemur/sw-mfg-core-releases/raw/main/sample_outputs/01_BOM_Hammadde_beta_v2.xlsx)** — Hammadde, net/ham ağırlık ve satın alma sınıflandırmalı BOM Excel'i
+* 💰 **[02_Maliyet_Teklif_DFM_beta_v2.xlsx](https://github.com/ugurtemur/sw-mfg-core-releases/raw/main/sample_outputs/02_Maliyet_Teklif_DFM_beta_v2.xlsx)** — Canlı formüllü CNC/Torna/Lazer maliyet, teklif ve DFM tasarruf raporu
+* 📐 **[03_ISO7200_3D_Atolye_Paketi_beta_v2.pdf](sample_outputs/03_ISO7200_3D_Atolye_Paketi_beta_v2.pdf)** — 8 sayfalık A3 ISO 7200 teknik resim paketi (1. sayfa 3D Gölgeli Montaj Kapağı + BOM)
+<!-- BENCHMARK_END -->
 ---
 
 ## Arayüz, Maliyet & Claude AI Entegrasyonu
