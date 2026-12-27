@@ -39,7 +39,7 @@
 - **Birleşik 54 Araçlı MCP Sunucusu (`SWCoreAI-MCP.exe`):** Python, sanal ortam veya terminal kurulumu olmadan **Google Antigravity** ve **Claude Desktop**'a tek tıkla bağlanan yerel MCP motoruyla modelinizi sıfırdan çizdirin, inceleyin, maliyetlendirin ve yönetin.
 
 <div align="center">
-  <img src="assets/preview_sw_addin.png" alt="SWCore AI Native SOLIDWORKS Add-In ve Üretim Paneli" width="98%" />
+  <img src="assets/preview_sw_addin_v32.png" alt="SWCore AI Native SOLIDWORKS Add-In ve Üretim Paneli" width="98%" />
   <br />
   <sub><em>SWCore AI — SOLIDWORKS içine yerleşik CommandManager sekmesi, sağ Task Pane canlı model takibi ve bağlı üretim/DFM paneli</em></sub>
 </div>
